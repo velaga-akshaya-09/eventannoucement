@@ -1,0 +1,52 @@
+
+
+body {
+    background-color: #0680fa;
+    color:white;
+}
+
+.header {
+    background-color: #0745ed;
+    color: white;
+    padding:20px ;
+    text-align: center;
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.event-card {
+    background-color: #0525f6;
+    padding: 20px;
+    max-width: 700px;
+    width: 100%;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(248, 248, 248, 0.977);
+}
+.event-card h2 {
+    margin-bottom: 10px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #0525f6;
+}
+
+.date {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.poster {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #0755f3;
+    margin-top: 20px;
+    color: white;
+}
+
